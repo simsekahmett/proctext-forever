@@ -1,0 +1,19 @@
+package-as: ProcTextForever
+
+# The addon lives in a subfolder, the rest of the repository is not packaged
+move-folders:
+  ProcTextForever/ProcTextForever: ProcTextForever
+
+ignore:
+  - README.md
+  - tests
+  - media
+  - deploy.ps1
+  - .gitignore
+  - .github
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+license-output: LICENSE.txt

@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: |cffffb020ProcText|r Forever
+## Notes: Shows procs, trinkets, weapon enchants and extra attacks as floating combat text.
+## Notes-trTR: Proc, trinket, silah enchant ve ekstra vuruşları yüzen savaş metni olarak gösterir.
+## Author: simsekahmett
+## Version: 1.0.0
+## SavedVariables: ProcTextForeverDB
+## IconTexture: Interface\AddOns\ProcTextForever\Media\icon
+## Category: Combat
+## X-Category: Combat
+## X-Website: https://github.com/simsekahmett/proctext-forever
+## X-License: MIT
+## X-Curse-Project-ID: 1883712
+## OptionalDeps: Parrot
+
+Core.lua
+Detect.lua
+Commands.lua

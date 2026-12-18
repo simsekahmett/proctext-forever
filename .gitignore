@@ -1,0 +1,6 @@
+dist/
+.release/
+*.zip
+*.log
+__pycache__/
+.DS_Store
